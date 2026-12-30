@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jhedmar Callupe | Robótica asistencial</title>
+<style>
+:root{--verde:#006954;--tinta:#102b36}
+body{margin:auto;width:min(1100px,90%);background:#f6f8f4;color:var(--tinta);font:17px/1.6 system-ui,sans-serif}
+header,nav,footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:26px 0}
+a,small{color:var(--verde);font-weight:600;text-underline-offset:5px}
+nav a{text-decoration:none;font-size:15px}
+nav a:hover{text-decoration:underline}
+section,footer{border-top:1px solid #cad5cf}
+section{padding:50px 0}
+#inicio,.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}
+.grid{grid-template-columns:repeat(3,1fr);align-items:stretch;gap:16px}
+h1,h2,h3{line-height:1.08;letter-spacing:-.045em;margin:18px 0}
+h1{font-size:clamp(44px,6vw,82px)}
+h2{font-size:35px;margin-top:0}
+h3{font-size:24px}
+small{font:bold 13px monospace;letter-spacing:.08em;text-transform:uppercase}
+p{max-width:65ch;color:#405960}
+.boton{display:inline-block;background:var(--verde);color:white;padding:12px 22px;border-radius:8px;text-decoration:none;margin-top:10px}
+.boton:hover{background:var(--tinta)}
+svg{width:100%;border-radius:24px}
+article{background:white;padding:24px;border:1px solid #dae2dd;border-radius:16px}
+article p{font-size:16px;margin:0}
+@media(max-width:760px){#inicio,.grid{grid-template-columns:1fr}section{padding:34px 0}svg{max-width:420px;margin:auto}}
+</style>
+</head>
+<body>
+<header><b>JC / Robótica</b>
+<nav><a href="#proyectos">Proyectos</a><a href="#docencia">Docencia</a><a href="#contacto">Contacto</a></nav>
+</header>
+<main>
+<!-- Edita aquí tu perfil -->
+<section id="inicio">
+<div>
+<small>Ingeniería Mecatrónica · UTEC · Perú</small>
+<h1>Jhedmar<br>Callupe Luna</h1>
+<strong>PhD · Docente investigador en robótica asistencial</strong>
+<p>Diseño robots que ayudan a las personas a desplazarse, practicar deporte y expresarse a través del movimiento.</p>
+<a class="boton" href="#proyectos">Explorar proyectos ↓</a>
+</div>
+<svg viewBox="0 0 440 380" role="img" aria-label="Brazo robótico con pinza">
+<defs><pattern id="puntos" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#427078"/></pattern></defs>
+<rect width="440" height="380" fill="#102b36"/>
+<rect width="440" height="380" fill="url(#puntos)"/>
+<path d="M43 269A171 171 0 0 1 385 269M320 242V315H44" fill="none" stroke="#70ddbe" stroke-width="2" stroke-dasharray="5 6"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 277L103 164 229 89 320 178" stroke="#89e8ca" fill="none" stroke-width="43"/>
+<path d="M320 178V208M300 239L290 208H350L340 239" fill="none" stroke="white" stroke-width="11"/>
+<path d="M90 315H230L209 281H111Z" fill="white"/>
+<g fill="#102b36" stroke="white" stroke-width="10">
+<circle cx="160" cy="277" r="33"/><circle cx="103" cy="164" r="31"/><circle cx="229" cy="89" r="28"/><circle cx="320" cy="178" r="19"/>
+</g>
+<circle cx="320" cy="269" r="19" fill="#ffb962"/>
+<path d="M60 316H380" stroke="#89e8ca" stroke-width="4"/>
+</g></svg>
+</section>
+<section id="proyectos">
+<h2>Proyectos de investigación</h2>
+<!-- Duplica un bloque article para añadir otro proyecto -->
+<div class="grid">
+<article><small>01 / Movilidad</small><h3>FreeWheels</h3><p>Una silla de ruedas eléctrica que interpreta los movimientos del cuerpo para dirigir el desplazamiento durante la danza y el deporte adaptado.</p></article>
+<article><small>02 / Biomecánica</small><h3>Prótesis transtibial</h3><p>Un mecanismo paralelo que reproduce movimientos del tobillo, como la flexión plantar y la dorsiflexión.</p></article>
+<article><small>03 / Asistencia</small><h3>Exoesqueleto para minería</h3><p>Un dispositivo de siete grados de libertad diseñado para asistir el movimiento del brazo en tareas mineras.</p></article>
+</div>
+</section>
+<section id="docencia">
+<h2>Fundamentos de Robótica</h2>
+<p>En el curso MT4001, los estudiantes aplican la cinemática, la dinámica y el control al desarrollo de brazos robóticos. Usan ROS y RViz para evaluar sus propuestas.</p>
+</section>
+</main>
+<!-- Sustituye ambas apariciones del correo -->
+<footer id="contacto"><strong>Contacto académico</strong><a href="mailto:tu.nombre@example.com">tu.nombre@example.com</a></footer>
+</body>
+</html>
